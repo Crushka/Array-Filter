@@ -1,0 +1,17 @@
+﻿  Paradigmas.cpp
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(21,21): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33): warning C4244: аргумент: преобразование "double" в "_Ty", возможна потеря данных
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33): warning C4244:         with
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33): warning C4244:         [
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33): warning C4244:             _Ty=int
+C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33): warning C4244:         ]
+      C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(59,33):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\Egor\source\repos\Paradigmas\Paradigmas\Paradigmas.cpp(74,32):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::vector<int,std::allocator<int>> transform<main::<lambda_2>>(const std::vector<int,std::allocator<int>> &,Transformer,int)"
+          with
+          [
+              Transformer=main::<lambda_2>
+          ]
+  
+  Paradigmas.vcxproj -> C:\Users\Egor\source\repos\Paradigmas\x64\Debug\Paradigmas.exe

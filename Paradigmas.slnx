@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Paradigmas/Paradigmas.vcxproj" Id="92a0c580-befb-4e3a-b4c2-149a97f3d10a" />
+</Solution>
